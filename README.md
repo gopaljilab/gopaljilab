@@ -100,6 +100,7 @@ A full-stack clinical decision-support platform designed to identify early diabe
 **Tech Stack:** Java, Spring Boot, HTML, CSS, JavaScript, PostgreSQL, EmailJS, Docker
 
 A modern, responsive restaurant web application featuring interactive table selection, real-time reservation availability, automated email confirmations, dynamic menu experiences, and database-backed reservation management.
+
 ---
 
 ## 📊 GitHub & Coding Statistics
