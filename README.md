@@ -71,30 +71,35 @@ I'm a passionate software developer interested in building practical, scalable, 
 
 ## 🔥 Featured Projects
 
-### 🩺 [Clinical Insight Engine](https://github.com/gopaljilab/Clinical-Insight-Engine)
+### 🛡️ [NetShield – AI-Powered Network Intrusion Detection System](https://github.com/gopaljilab/NetShield)
 
-**Tech Stack:** TypeScript, Python, Express.js, React
+**Tech Stack:** Python, FastAPI, React, TypeScript, Machine Learning, XGBoost, Scikit-learn, Docker
 
-A clinical decision-support ecosystem designed to identify early metabolic risk signals. Integrates a machine learning microservice with responsive clinical dashboards to help present health-related insights.
+An AI-powered Network Intrusion Detection System (NIDS) designed to identify suspicious network traffic using machine learning. Features real-time traffic classification, threat detection, security dashboards, and network telemetry analysis to help identify potential cyber threats.
 
-### 🔐 [NVCET Blockchain Certification System](https://github.com/gopaljilab/NVCET-Blockchain-Certification-System)
+### 🏭 [GAVS-MUNIM – AI Procurement & Profitability Intelligence](https://github.com/gopaljilab/GAVS-MUNIM)
 
-**Tech Stack:** HTML, Bootstrap, JavaScript, React, Express.js
+**Tech Stack:** Java, Spring Boot, React, TypeScript, PostgreSQL, Vite
 
-A blockchain-based certificate verification platform developed for the Smart India Hackathon (SIH). Designed to help universities issue tamper-resistant digital certificates and enable recruiters to verify credentials efficiently.
+An AI-powered procurement and commercial intelligence platform for small sheet-metal fabrication businesses. Streamlines supplier quote analysis, material procurement, bill of materials management, profitability calculations, commercial quotations, and approval workflows.
 
-### 🍽️ [OmRestaurant](https://github.com/gopaljilab/OmRestaurant)
+### 🍽️ [MealSync – Intelligent Food Management Platform](https://github.com/gopaljilab/MealSync)
 
-**Tech Stack:** PHP, SQL, Bootstrap
+**Tech Stack:** TypeScript, React, Node.js, PostgreSQL, Drizzle ORM, OpenAPI
 
-A restaurant and food-ordering web application featuring menu browsing, user registration, authentication, order placement, newsletter subscriptions, and contact forms.
+A smart food management and redistribution platform for PGs, hostels, and shared-living communities. Connects residents, property owners, and NGOs through meal planning, demand prediction, food waste analytics, and automated surplus food redistribution.
 
-### 🌐 [Personal Portfolio](https://github.com/gopaljilab/portfolio)
+### 🩺 [Clinical Insight Engine – AI-Powered Clinical Decision Support](https://github.com/gopaljilab/Clinical-Insight-Engine)
 
-**Tech Stack:** HTML, CSS, JavaScript
+**Tech Stack:** React, TypeScript, Python, Express.js, PostgreSQL, Scikit-learn
 
-A responsive personal portfolio website showcasing my technical skills, featured projects, professional background, and contact information.
+A full-stack clinical decision-support platform designed to identify early diabetes risk signals from routine patient data. Combines interpretable machine learning with interactive dashboards, personalized risk assessments, clinical insights, and patient-friendly recommendations.
 
+### 🍴 [OmRestaurant – Modern Restaurant Management Platform](https://github.com/gopaljilab/OmRestaurant)
+
+**Tech Stack:** Java, Spring Boot, HTML, CSS, JavaScript, PostgreSQL, EmailJS, Docker
+
+A modern, responsive restaurant web application featuring interactive table selection, real-time reservation availability, automated email confirmations, dynamic menu experiences, and database-backed reservation management.
 ---
 
 ## 📊 GitHub & Coding Statistics
