@@ -1,9 +1,5 @@
-# 👋 Hi, I'm Gopal Gupta
-
-<h3 align="center">Java Full-Stack Developer | Frontend Specialist | Aspiring Software Engineer</h3>
-
 <p align="center">
-  Building clean, scalable, and user-focused web applications with modern frontend technologies and reliable backend architectures.
+  <img src="./profile.svg" alt="Gopal Gupta - Java Full-Stack Developer and Frontend Specialist" width="100%" />
 </p>
 
 <p align="center">
